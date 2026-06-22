@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Office Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="login" data-role="college" data-next="college.html">
+  <main class="login-shell">
+    <section class="card">
+      <h2>College Office Login</h2>
+      <p class="muted">Use the secure college office credentials issued by the administrator.</p>
+      <label for="username">Username</label>
+      <input id="username" autocomplete="username">
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password">
+      <button class="button primary full" id="loginBtn">Login</button>
+      <div id="loginMessage"></div>
+      <p><a class="muted" href="index.html">Back to home</a></p>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

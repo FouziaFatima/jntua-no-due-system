@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verify No-Due Certificate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="verify">
+  <header class="site-header">
+    <div class="header-inner top-actions">
+      <div class="brand">
+        <img src="images/jntua-logo.png" alt="JNTUA Logo" class="logo">
+        <div>
+          <h1>Certificate Verification</h1>
+          <p>Check temporary no-due certificate authenticity</p>
+        </div>
+      </div>
+      <nav class="nav-actions">
+        <a class="button light" href="index.html">Home</a>
+        <a class="button light" href="student.html">Student Portal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Verify Application ID</h2>
+      <label for="verifyId">Application ID</label>
+      <input id="verifyId" placeholder="Enter application ID">
+      <button class="button primary" id="verifyBtn">Verify</button>
+      <div id="verifyResult"></div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

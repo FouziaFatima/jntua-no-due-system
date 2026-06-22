@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hostel Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="office" data-role="hostel">
+  <header class="site-header">
+    <div class="header-inner top-actions">
+      <div class="brand">
+        <img src="images/jntua-logo.png" alt="JNTUA Logo" class="logo">
+        <div>
+          <h1>Hostel Office Dashboard</h1>
+          <p>Verify hostel dues and update application status</p>
+        </div>
+      </div>
+      <nav class="nav-actions">
+        <a class="button light" href="index.html">Home</a>
+        <button class="button light" id="logoutBtn">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="dashboardStats" class="grid grid-4"></section>
+
+    <section class="card" style="margin-top: 22px;">
+      <h2>Hostel Applications</h2>
+      <div class="toolbar">
+        <input id="search" placeholder="Search by registration number or name">
+        <select id="filter">
+          <option value="All">All Status</option>
+          <option value="Pending">Pending</option>
+          <option value="Approved">Approved</option>
+          <option value="Rejected">Rejected</option>
+        </select>
+        <button class="button primary" id="refreshBtn">Refresh</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Application</th>
+              <th>Student</th>
+              <th>Purpose</th>
+              <th>Hostel Due</th>
+              <th>Status</th>
+              <th>Remark</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="applicationTable"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

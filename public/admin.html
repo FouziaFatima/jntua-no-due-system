@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin">
+  <header class="site-header">
+    <div class="header-inner top-actions">
+      <div class="brand">
+        <img src="images/jntua-logo.png" alt="JNTUA Logo" class="logo">
+        <div>
+          <h1>Admin Dashboard</h1>
+          <p>Overall monitoring for temporary no-due applications</p>
+        </div>
+      </div>
+      <nav class="nav-actions">
+        <a class="button light" href="index.html">Home</a>
+        <button class="button light" id="logoutBtn">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="dashboardStats" class="grid grid-4"></section>
+
+    <section class="grid grid-2" style="margin-top: 22px;">
+      <div class="card">
+        <h2>Due Analysis</h2>
+        <div id="dueStats"></div>
+      </div>
+      <div class="card">
+        <h2>Recent Applications</h2>
+        <div id="recentApplications"></div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top: 22px;">
+      <h2>Office Shortcuts</h2>
+      <div class="nav-actions">
+        <a class="button success" href="hostel.html">Open Hostel Dashboard</a>
+        <a class="button primary" href="college.html">Open College Dashboard</a>
+        <a class="button light" href="verify.html">Verify Certificate</a>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top: 22px;">
+      <h2>Student Records</h2>
+      <div class="grid grid-3">
+        <div>
+          <label for="student-regNo">Registration Number</label>
+          <input id="student-regNo" autocomplete="off">
+        </div>
+        <div>
+          <label for="student-name">Student Name</label>
+          <input id="student-name" autocomplete="off">
+        </div>
+        <div>
+          <label for="student-course">Course</label>
+          <input id="student-course" autocomplete="off">
+        </div>
+        <div>
+          <label for="student-branch">Branch</label>
+          <input id="student-branch" autocomplete="off">
+        </div>
+        <div>
+          <label for="student-year">Year</label>
+          <input id="student-year" autocomplete="off">
+        </div>
+        <div>
+          <label for="student-mobile">Mobile</label>
+          <input id="student-mobile" autocomplete="off">
+        </div>
+        <div>
+          <label for="student-email">Email</label>
+          <input id="student-email" type="email" autocomplete="off">
+        </div>
+        <div>
+          <label for="student-hostelDue">Hostel Due</label>
+          <input id="student-hostelDue" type="number" min="0" value="0">
+        </div>
+        <div>
+          <label for="student-collegeDue">College Due</label>
+          <input id="student-collegeDue" type="number" min="0" value="0">
+        </div>
+      </div>
+      <div class="nav-actions">
+        <button class="button primary" id="saveStudentBtn">Save Student</button>
+        <button class="button light" id="refreshStudentsBtn">Refresh List</button>
+      </div>
+      <div id="studentAdminMessage"></div>
+
+      <div class="table-wrap" style="margin-top: 18px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Student</th>
+              <th>Course</th>
+              <th>Year</th>
+              <th>Contact</th>
+              <th>Hostel Due</th>
+              <th>College Due</th>
+            </tr>
+          </thead>
+          <tbody id="studentTable"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

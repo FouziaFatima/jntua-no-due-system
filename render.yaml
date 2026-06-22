@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: jntua-no-due-api
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB
+        value: jntua_no_due
+      - key: PUBLIC_APP_URL
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: HOSTEL_USERNAME
+        sync: false
+      - key: HOSTEL_PASSWORD
+        sync: false
+      - key: COLLEGE_USERNAME
+        sync: false
+      - key: COLLEGE_PASSWORD
+        sync: false

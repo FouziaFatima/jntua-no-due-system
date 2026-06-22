@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal - Temporary No-Due</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="student">
+  <header class="site-header">
+    <div class="header-inner top-actions">
+      <div class="brand">
+        <img src="images/jntua-logo.png" alt="JNTUA Logo" class="logo">
+        <div>
+          <h1>Student Portal</h1>
+          <p>Apply and track temporary no-due certificate status</p>
+        </div>
+      </div>
+      <nav class="nav-actions">
+        <a class="button light" href="index.html">Home</a>
+        <a class="button light" href="verify.html">Verify</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" id="studentLoginCard">
+      <h2>Student Login</h2>
+      <p class="muted">Enter a valid registration number from the student data.</p>
+      <label for="regNo">Registration Number</label>
+      <input id="regNo" placeholder="Enter registration number" autocomplete="off">
+      <button class="button primary" id="studentLoginBtn">Login</button>
+      <div id="studentMessage"></div>
+    </section>
+
+    <section id="studentDashboard" class="hidden"></section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

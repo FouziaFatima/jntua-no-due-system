@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="login" data-role="admin" data-next="admin.html">
+  <main class="login-shell">
+    <section class="card">
+      <h2>Admin Login</h2>
+      <p class="muted">Use the secure admin credentials issued by the college administrator.</p>
+      <label for="username">Username</label>
+      <input id="username" autocomplete="username">
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password">
+      <button class="button primary full" id="loginBtn">Login</button>
+      <div id="loginMessage"></div>
+      <p><a class="muted" href="index.html">Back to home</a></p>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
